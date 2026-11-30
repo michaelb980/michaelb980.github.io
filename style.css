@@ -209,3 +209,50 @@ video {
     gap: 8px;
   }
 }
+:root {
+  --paper: #edf0f2;
+  --ink: #202830;
+  --muted: #485560;
+  --line: #bdc7cd;
+  --accent: #265877;
+  --frame: #f8f9fa;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+
+h1, h2 {
+  font-family: inherit;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.08;
+}
+
+h1 {
+  max-width: 15ch;
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+h2 {
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
+}
+
+figcaption, .label {
+  font-family: inherit;
+  font-size: 0.85rem;
+  letter-spacing: 0;
+}
+
+figcaption {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.label {
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: none;
+}
