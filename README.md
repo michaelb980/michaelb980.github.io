@@ -1,11 +1,1 @@
 # michaelb980.github.io
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  Michael’s Engineering Portfolio
-</head>
-<body>
-  <h1>Michael’s Engineering Portfolio</h1>
-  <p>I study mechanical engineering at LSU.</p>
-</body>
-</html>
