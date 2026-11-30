@@ -14,9 +14,8 @@ layout: null
   <header class="masthead wrap">
     <div>
       <strong>Michael BouMikhael</strong>
-      <span>Mechanical Engineering · LSU</span>
+      <span>Mechanical Engineering @ LSU</span>
     </div>
-    <a href="https://github.com/michaelb980">GitHub ↗</a>
   </header>
 
   <main class="wrap">
@@ -35,14 +34,6 @@ layout: null
           {% break %}
         {% endif %}
       {% endfor %}
-
-      <figure class="cover">
-        <a href="{{ cover_image | uri_escape }}">
-          <img src="{{ cover_image | uri_escape }}"
-               alt="Cutaway showing the components inside the vacuum assembly">
-        </a>
-        <figcaption>Vacuum assembly · Cutaway view</figcaption>
-      </figure>
 
       <div class="cad-gallery">
         {% unless cover_image == section_image %}
