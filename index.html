@@ -3,33 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mechanical engineering projects by Michael BouMikhael at LSU.">
   <title>Michael BouMikhael | Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
     <header>
-      <p class="intro">Mechanical Engineering @ LSU</p>
+      <p class="eyebrow">Mechanical Engineering · LSU</p>
       <h1>Michael BouMikhael</h1>
-      <p>I study how mechanical systems work through reverse engineering,
-        CAD modeling, and fluid simulation.</p>
+      <p class="intro">
+        I use CAD and simulation to study how machines work, from the
+        airflow through a vacuum fan to the motion of a gear train.
+      </p>
     </header>
 
-    <section>
-      <h2>Projects</h2>
+    <section aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Engineering projects</h2>
+
       <div class="projects">
         <article>
+          <p class="eyebrow">Fluid mechanics</p>
           <h3>Vacuum fan redesign</h3>
-          <p>I modeled a vacuum impeller in Fusion and used Autodesk CFD
-            to study how air moves through the rotating blades.</p>
+          <p>
+            Could a different blade shape improve suction with the same motor?
+            I modeled the impeller in Fusion and used Autodesk CFD to study
+            airflow around the rotating blades.
+          </p>
         </article>
+
         <article>
+          <p class="eyebrow">Mechanical design</p>
           <h3>Gear train design</h3>
-          <p>I built a gear train in Fusion, adjusted the spacing
-            so the teeth meshed, and animated the gears in motion.</p>
+          <p>
+            I modeled spur gears in Fusion and adjusted the distance between
+            their centers so the teeth could mesh. I then animated the assembly
+            to show how one gear drives the next.
+          </p>
         </article>
       </div>
     </section>
+
+    <footer>
+      <a href="https://github.com/michaelb980">Find me on GitHub →</a>
+    </footer>
   </main>
 </body>
 </html>
