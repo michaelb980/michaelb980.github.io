@@ -3,55 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Mechanical engineering projects by Michael BouMikhael at LSU.">
+  <meta name="theme-color" content="#f6f5ef">
+  <meta name="description" content="Michael BouMikhael’s mechanical engineering portfolio at LSU. Explore a vacuum reverse-engineering study and a CAD gear train project.">
   <title>Michael BouMikhael | Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <header>
-      <p class="eyebrow">Mechanical Engineering · LSU</p>
-      <h1>Michael BouMikhael</h1>
-      <p class="intro">
-        I use CAD and simulation to study how machines work, from the
-        airflow through a vacuum fan to the motion of a gear train.
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="signature" href="#top">Michael BouMikhael</a>
+      <nav aria-label="Main navigation">
+        <a href="#vacuum">Vacuum study</a>
+        <a href="#gears">Gear train</a>
+        <a href="https://github.com/michaelb980">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">Louisiana State University · Mechanical Engineering</p>
+      <h1 id="page-title">Engineering portfolio</h1>
+      <p class="lead">
+        I’m Michael BouMikhael. I use CAD and simulation to explore how
+        machines work, from the path air takes through a vacuum to the motion
+        passed between two gears.
       </p>
-    </header>
-
-    <section aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Engineering projects</h2>
-
-      <div class="projects">
-        <article>
-          <p class="eyebrow">Fluid mechanics</p>
-          <h3>Vacuum fan redesign</h3>
-          <img
-            src="simulation%20screenshot.png"
-            alt="CFD simulation of airflow around the vacuum impeller"
-            style="display: block; width: 100%; height: auto; margin: 16px 0; border-radius: 6px;"
-          >
-          <p>
-            Could a different blade shape improve suction with the same motor?
-            I modeled the impeller in Fusion and used Autodesk CFD to study
-            airflow around the rotating blades.
-          </p>
-        </article>
-
-        <article>
-          <p class="eyebrow">Mechanical design</p>
-          <h3>Gear train design</h3>
-          <p>
-            I modeled spur gears in Fusion and adjusted the distance between
-            their centers so the teeth could mesh. I then animated the assembly
-            to show how one gear drives the next.
-          </p>
-        </article>
-      </div>
     </section>
 
-    <footer>
-      <a href="https://github.com/michaelb980">Find me on GitHub →</a>
-    </footer>
+    <article id="vacuum" aria-labelledby="vacuum-title">
+      <div class="feature">
+        <div class="feature-copy">
+          <p class="eyebrow">Reverse engineering</p>
+          <h2 id="vacuum-title">Inside a vacuum</h2>
+          <p>
+            Our team reverse-engineered a vacuum to understand how the
+            housing, motor, and fan work together. We reconstructed the
+            assembly in CAD, opened it up in section views, and examined
+            airflow around the impeller.
+          </p>
+          <div class="credits">
+            <strong>Project contributors</strong>
+            <small>Abigail Pendergras, Jillian Monser, Kellsey Albano,
+              Alexis Balfantz, Pranay Patel, and Michael BouMikhael.</small>
+          </div>
+        </div>
+
+        <figure class="hero-figure">
+          <a href="vacuum-cutaway.png" aria-label="Open the full-size vacuum cutaway">
+            <img src="vacuum-cutaway.png"
+                 alt="Rendered cross section of the reverse-engineered vacuum assembly">
+          </a>
+          <figcaption>Vacuum assembly · Rendered cutaway</figcaption>
+        </figure>
+      </div>
+
+      <section class="study-section" aria-labelledby="assembly-title">
+        <h3 id="assembly-title">Anatomy of the assembly</h3>
+        <p class="section-intro">
+          The top case shows the shape of the enclosure. The section view
+          reveals how the components fit inside it, while the isolated fan
+          model makes the blade geometry easier to see.
+        </p>
+
+        <div class="gallery">
+          <figure>
+            <a class="image-frame" href="Screenshot%20case%20top.png">
+              <img src="Screenshot%20case%20top.png" loading="lazy"
+                   alt="CAD model of the vacuum’s top case">
+            </a>
+            <figcaption>Top case</figcaption>
+          </figure>
+
+          <figure>
+            <a class="image-frame" href="Screenshot%20cut%20section%20vacuum%20assembly.png">
+              <img src="Screenshot%20cut%20section%20vacuum%20assembly.png"
+                   loading="lazy" alt="Section view through the vacuum assembly">
+            </a>
+            <figcaption>Assembly section</figcaption>
+          </figure>
+
+          <figure>
+            <a class="image-frame" href="Screenshot%20fan.png">
+              <img src="Screenshot%20fan.png" loading="lazy"
+                   alt="Isolated CAD model of the vacuum fan and its blades">
+            </a>
+            <figcaption>Fan geometry</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="study-section" aria-labelledby="airflow-title">
+        <h3 id="airflow-title">From blade geometry to airflow</h3>
+        <p class="section-intro">
+          Could a change in blade shape improve suction at the same motor
+          input? We used Autodesk CFD to investigate airflow around the
+          rotating fan. The still image lets you inspect the simulation
+          closely, and the video shows the fan study in motion.
+        </p>
+
+        <div class="media-pair">
+          <figure>
+            <a class="image-frame" href="simulation%20screenshot.png">
+              <img src="simulation%20screenshot.png" loading="lazy"
+                   alt="Autodesk CFD simulation of the vacuum fan">
+            </a>
+            <figcaption>Airflow study · Autodesk CFD</figcaption>
+          </figure>
+
+          <figure>
+            <video controls playsinline preload="metadata"
+                   poster="Screenshot%20fan.png"
+                   aria-label="Vacuum fan project video">
+              <source src="fan%20video.mp4" type="video/mp4">
+            </video>
+            <figcaption>Fan study · <a href="fan%20video.mp4">Open video ↗</a></figcaption>
+          </figure>
+        </div>
+      </section>
+    </article>
+
+    <article id="gears" class="gear-project" aria-labelledby="gear-title">
+      <div>
+        <p class="eyebrow">Mechanical design</p>
+        <h2 id="gear-title">Gear train design</h2>
+      </div>
+      <p>
+        I modeled a spur gear train in Fusion and adjusted the center
+        distances so adjacent teeth could mesh. Animating the assembly let
+        me examine how each gear’s tooth count affects the speed of the
+        next gear and how each mesh reverses the direction of rotation.
+      </p>
+    </article>
   </main>
+
+  <footer class="wrap">
+    <span>Michael BouMikhael</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>
