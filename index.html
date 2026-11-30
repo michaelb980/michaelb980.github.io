@@ -1,12 +1,9 @@
----
-layout: null
----
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Michael BouMikhael’s mechanical engineering portfolio at LSU.">
+  <meta name="description" content="Michael BouMikhael’s mechanical engineering portfolio @ LSU.">
   <title>Michael BouMikhael | Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,7 +11,7 @@ layout: null
   <header class="masthead wrap">
     <div>
       <strong>Michael BouMikhael</strong>
-      <span>Mechanical Engineering @ LSU</span>
+      <span>Mechanical Engineering · LSU</span>
     </div>
   </header>
 
@@ -22,44 +19,39 @@ layout: null
     <article aria-labelledby="vacuum-title">
       <div class="project-heading">
         <h1 id="vacuum-title">Vacuum reverse engineering</h1>
-        <p>I modeled the impeller in Fusion and studied airflow around its blades in Autodesk CFD.</p>
+        <p>
+          Our team reconstructed the vacuum assembly in CAD.
+          I modeled the impeller in Fusion and used Autodesk CFD
+          to study airflow around its rotating blades.
+        </p>
       </div>
 
-      {% assign section_image = 'Screenshot cut section vacuum assembly.png' %}
-      {% assign cover_image = section_image %}
-      {% for file in site.static_files %}
-        {% assign filename = file.name | downcase %}
-        {% if filename contains 'screenshot rendering cross section' or filename == 'vacuum-cutaway.png' %}
-          {% assign cover_image = file.name %}
-          {% break %}
-        {% endif %}
-      {% endfor %}
-
       <div class="cad-gallery">
-        {% unless cover_image == section_image %}
         <figure>
           <a href="Screenshot%20cut%20section%20vacuum%20assembly.png">
-            <img src="Screenshot%20cut%20section%20vacuum%20assembly.png"
-                 alt="Section through the assembled vacuum" loading="lazy">
+            <img
+              src="Screenshot%20cut%20section%20vacuum%20assembly.png"
+              alt="Cross section showing how the components fit inside the vacuum housing">
           </a>
-          <figcaption>Assembly section</figcaption>
+          <figcaption>Vacuum assembly cross section</figcaption>
         </figure>
-        {% endunless %}
 
         <figure>
           <a href="Screenshot%20case%20top.png">
-            <img src="Screenshot%20case%20top.png"
-                 alt="CAD drawing of the vacuum’s upper housing" loading="lazy">
+            <img
+              src="Screenshot%20case%20top.png"
+              alt="CAD model of the top motor case">
           </a>
-          <figcaption>Upper housing</figcaption>
+          <figcaption>Top motor case</figcaption>
         </figure>
 
         <figure>
           <a href="Screenshot%20fan.png">
-            <img src="Screenshot%20fan.png"
-                 alt="CAD drawing of the impeller and its blades" loading="lazy">
+            <img
+              src="Screenshot%20fan.png"
+              alt="CAD drawing showing the vacuum impeller and its blades">
           </a>
-          <figcaption>Impeller geometry</figcaption>
+          <figcaption>Fan geometry</figcaption>
         </figure>
       </div>
 
@@ -67,26 +59,32 @@ layout: null
         <div>
           <p class="label">Autodesk CFD</p>
           <h2 id="simulation-title">Airflow simulation</h2>
-          <a class="still-link" href="simulation%20screenshot.png">View full-size still ↗</a>
+          <a class="still-link" href="simulation%20screenshot.png">
+            View full-size simulation image ↗
+          </a>
         </div>
 
-        <video controls playsinline preload="none"
-               poster="simulation%20screenshot.png"
-               aria-label="Vacuum fan simulation">
+        <video
+          controls
+          playsinline
+          preload="none"
+          poster="simulation%20screenshot.png"
+          aria-label="Airflow simulation around the vacuum fan">
           <source src="fan%20video.mp4" type="video/mp4">
-          <a href="fan%20video.mp4">Open the simulation video</a>
+          <a href="fan%20video.mp4">Open the fan simulation video</a>
         </video>
       </section>
 
       <p class="credits">
-        <strong>Project team</strong> · Abigail Pendergras, Jillian Monser,
-        Kellsey Albano, Alexis Balfantz, Pranay Patel, and Michael BouMikhael.
+        <strong>Project contributors</strong> · Michael BouMikhael,
+        Abigail Pendergras, Jillian Monser, Kellsey Albano,
+        Alexis Balfantz, and Pranay Patel.
       </p>
     </article>
 
-    <section class="gear-project" aria-labelledby="gears-title">
-      <h2 id="gears-title">Gear train design</h2>
-      <p>Spur gear modeling and motion study in Fusion.</p>
+    <section class="gear-project" aria-labelledby="gear-title">
+      <h2 id="gear-title">Gear train design</h2>
+      <p>I modeled and animated a spur gear train in Fusion to study how each gear drives the next.</p>
     </section>
   </main>
 </body>
