@@ -3,7 +3,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Michael’s Engineering Portfolio</title>
+  Michael’s Engineering Portfolio
 </head>
 <body>
   <h1>Michael’s Engineering Portfolio</h1>
