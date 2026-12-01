@@ -256,8 +256,3 @@ figcaption {
   font-weight: 600;
   text-transform: none;
 }
-.toy-drawing {
-  width: 70px;
-  max-width: 100%;
-  justify-self: start;
-}
