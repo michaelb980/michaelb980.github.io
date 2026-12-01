@@ -3,16 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Michael BouMikhael’s mechanical engineering portfolio @ LSU.">
+  <meta name="description" content="Michael BouMikhael’s mechanical engineering portfolio at LSU.">
   <title>Michael BouMikhael | Engineering Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="masthead wrap">
-    <div>
-      <strong>Michael BouMikhael</strong>
-      <span>Mechanical Engineering Co. '30 @ LSU</span>
-    </div>
+    <strong>Michael BouMikhael</strong>
+    <span>Mechanical Engineering Co. '30 @ LSU</span>
   </header>
 
   <main class="wrap">
@@ -22,7 +20,9 @@
         <p>
           Our team reconstructed the vacuum assembly in CAD. I modeled the
           impeller in Fusion and used Autodesk CFD to study airflow around
-          its rotating blades.
+          its rotating blades. I personally fully designed the impeller,
+          and motor casing then ran simulation on the impeller to propose
+          potential design improvements.
         </p>
       </div>
 
@@ -31,7 +31,7 @@
           <a href="Screenshot%20cut%20section%20vacuum%20assembly.png">
             <img
               src="Screenshot%20cut%20section%20vacuum%20assembly.png"
-              alt="Cross section showing how the components fit inside the vacuum housing">
+              alt="Cross section showing the components inside the vacuum housing">
           </a>
           <figcaption>Assembly section</figcaption>
         </figure>
@@ -42,24 +42,24 @@
               src="Screenshot%20case%20top.png"
               alt="Dimensioned engineering drawing of the top motor case">
           </a>
-          <figcaption>Upper housing</figcaption>
+          <figcaption>Top motor case</figcaption>
         </figure>
 
         <figure>
           <a href="Screenshot%20fan.png">
             <img
               src="Screenshot%20fan.png"
-              alt="Dimensioned engineering drawing of the impeller and its curved blades">
+              alt="Dimensioned engineering drawing of the vacuum impeller">
           </a>
           <figcaption>Impeller geometry</figcaption>
         </figure>
       </div>
 
-      <section class="simulation" aria-labelledby="simulation-title">
+      <section class="media-section" aria-labelledby="simulation-title">
         <div>
           <p class="label">Autodesk CFD</p>
           <h2 id="simulation-title">Airflow simulation</h2>
-          <a class="still-link" href="simulation%20screenshot.png">
+          <a class="media-link" href="simulation%20screenshot.png">
             View full-size simulation image
           </a>
         </div>
@@ -82,12 +82,41 @@
       </p>
     </article>
 
-    <section class="gear-project" aria-labelledby="gear-title">
-      <h2 id="gear-title">Gear train design</h2>
-      <p>
-        I modeled and animated a spur gear train in Fusion to study how each
-        gear drives the next.
-      </p>
+    <article class="media-section toy-project" aria-labelledby="toy-title">
+      <div>
+        <p class="label">Individual project</p>
+        <h2 id="toy-title">Wind-up toy teardown</h2>
+        <p class="project-note">
+          I took apart a wind-up toy and documented its mechanism
+          in a hand-drawn engineering drawing.
+        </p>
+      </div>
+
+      <figure class="toy-drawing">
+        <a href="Screenshot%202026-11-30%20185043.png">
+          <img
+            src="Screenshot%202026-11-30%20185043.png"
+            alt="Hand-drawn engineering drawing of the wind-up toy mechanism"
+            loading="lazy">
+        </a>
+        <figcaption>Hand-drawn engineering drawing · Click to enlarge</figcaption>
+      </figure>
+    </article>
+
+    <section class="documents" aria-labelledby="documents-title">
+      <h2 id="documents-title">Documents</h2>
+      <ul class="document-list">
+        <li>
+          <a class="document-name" href="Resume.pdf">Résumé</a>
+          <span class="document-status">PDF</span>
+        </li>
+        <li>
+          <a class="document-name" href="Final%20Report%20PDF.pdf">
+            Vacuum engineering report
+          </a>
+          <span class="document-status">PDF</span>
+        </li>
+      </ul>
     </section>
   </main>
 </body>
